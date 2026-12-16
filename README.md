@@ -34,6 +34,8 @@ This project is built using **PlatformIO** and relies on the following key libra
 
 ## 📸 Gallery
 
+![Modelo 3D do DRYBOX (drybox2.FCStd)](model/drybox2_render.png)
+
 <p align="center">
   <img src="https://github.com/user-attachments/assets/9b974aaa-467c-44ba-a33f-4f70752442f6" width="45%" />
   <img src="https://github.com/user-attachments/assets/18a33049-ba05-400a-8d1e-2e25acbca712" width="45%" />
