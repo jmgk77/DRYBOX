@@ -32,18 +32,16 @@ This project is built using **PlatformIO** and relies on the following key libra
 *   **ESPAsyncWiFiManager:** For captive portal WiFi configuration.
 *   **ESPAsyncHTTPUpdateServer:** For OTA updates via the browser.
 
-## 📸 Gallery
+## 📸 Galeria
+
+| Montado | Tampa |
+|---|---|
+| ![DRYBOX montado](docs/fotos/drybox_montado.jpg) | ![Tampa do DRYBOX](docs/fotos/drybox_tampa.jpg) |
+| ![Eletrônica na tampa](docs/fotos/drybox_eletronica.jpg) | ![Ventoinha, fusível e SSR na base](docs/fotos/drybox_ventoinha.jpg) |
+
+## 🧊 Modelo 3D
 
 ![Modelo 3D do DRYBOX (drybox2.FCStd)](model/drybox2_render.png)
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/9b974aaa-467c-44ba-a33f-4f70752442f6" width="45%" />
-  <img src="https://github.com/user-attachments/assets/18a33049-ba05-400a-8d1e-2e25acbca712" width="45%" />
-</p>
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/ea8dfc6d-2056-4e65-a351-4de44dd146e0" width="45%" />
-  <img src="https://github.com/user-attachments/assets/ffa24013-786e-4481-8d79-32a7b0545378" width="45%" />
-</p>
 
 ## 🗺 Roadmap
 
